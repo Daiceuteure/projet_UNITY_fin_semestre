@@ -1,0 +1,60 @@
+# =====================================================================
+#  .gitignore pour Unity 6
+#  À poser À CÔTÉ du dossier Assets/ (la racine du projet Unity).
+#  Tout ce qui est listé ici est regénéré par Unity : on ne l'envoie jamais.
+# =====================================================================
+
+# --- Dossiers regénérés par Unity (des Go, recréés à l'ouverture) ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# --- Vos builds (le .exe se rend en .zip, pas sur Git) ---
+/[Bb]uild/
+/[Bb]uilds/
+
+# --- Les .meta sont INDISPENSABLES : on les garde toujours ---
+!/[Aa]ssets/**/*.meta
+
+# --- Fichiers générés par Visual Studio / Rider / VS Code ---
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- Rapports de crash, paquets exportés ---
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.app
+*_BurstDebugInformation_DoNotShip/
+
+# --- Système ---
+Thumbs.db
+Desktop.ini
+.DS_Store
