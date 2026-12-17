@@ -10,7 +10,12 @@ public class Teleport_through_scenes : MonoBehaviour
 			SceneManager.LoadScene("Assets/Scenes/Space_scene.unity");
 			//Application.Quit;
 		}
-	}
+
+        if (other.CompareTag("goto_eclipse_hub"))
+        {
+            SceneManager.LoadScene("Assets/Scenes/Hub_scene.unity");
+        }
+    }
 		
   
 }

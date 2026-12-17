@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Space
   - Croissant_space
+  - goto_eclipse_hub
   layers:
   - Default
   - TransparentFX
