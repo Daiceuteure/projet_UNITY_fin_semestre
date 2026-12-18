@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: Test_dialogues
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   _texte: textedansletexte
-  _speed: 0.2
+  _texte02: dialogue 02
+  _speed: 0.1
   _color: {r: 1, g: 1, b: 1, a: 0}
