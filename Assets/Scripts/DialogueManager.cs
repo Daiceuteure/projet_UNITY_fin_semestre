@@ -33,11 +33,13 @@ public class DialogueManager : MonoBehaviour
 
     public void StartDialogue(DialogueData _data)
     {
+        _croissant_texte.color = Color.red;
         StartCoroutine(TypeLine(_data));
     }
 
     public void Dialogue_02(DialogueData _data)
     {
+        _croissant_texte.color = Color.blue;
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine02(_data));
@@ -45,6 +47,7 @@ public class DialogueManager : MonoBehaviour
 
     public void Dialogue_03(DialogueData _data)
     {
+        _croissant_texte.color = Color.red;
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine03(_data));
@@ -52,6 +55,7 @@ public class DialogueManager : MonoBehaviour
 
     public void Dialogue_04(DialogueData _data)
     {
+        _croissant_texte.color = Color.blue;
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine04(_data));
@@ -59,11 +63,16 @@ public class DialogueManager : MonoBehaviour
 
     public void Dialogue_05(DialogueData _data)
     {
+        _croissant_texte.color = Color.red;
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine05(_data));
     }
 
+    public void EraseText()
+    {
+        _croissant_texte.text = "";
+    }
     public void SkipDialogue(DialogueData _data)
     {
         StopAllCoroutines();
@@ -78,7 +87,6 @@ public class DialogueManager : MonoBehaviour
             _croissant_texte.text += c;
             yield return new WaitForSeconds(_data._speed);
         }
-        yield return new WaitForSeconds(1);
         _pass_button.Enable();
 
     }
@@ -91,7 +99,6 @@ public class DialogueManager : MonoBehaviour
             _croissant_texte.text += c;
             yield return new WaitForSeconds(_data._speed);
         }
-        yield return new WaitForSeconds(1);
         _pass_button.Enable();
     }
 
