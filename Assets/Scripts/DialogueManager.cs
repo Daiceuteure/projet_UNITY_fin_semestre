@@ -6,6 +6,10 @@ public class DialogueManager : MonoBehaviour
 {
     public TextMeshProUGUI _croissant_texte;
 
+
+
+
+
     public static DialogueManager Instance
     {
         get;private set;
@@ -28,6 +32,13 @@ public class DialogueManager : MonoBehaviour
         StartCoroutine(TypeLine(_data));
     }
 
+    public void SkipDialogue(DialogueData _data)
+    {
+        StopAllCoroutines();
+        _croissant_texte.text = _data._texte;
+        Debug.Log("skip");
+    }
+
     public IEnumerator TypeLine(DialogueData _data)
     {
         foreach (char c in _data._texte.ToCharArray())
@@ -36,5 +47,9 @@ public class DialogueManager : MonoBehaviour
             yield return new WaitForSeconds(_data._speed);
         }
     }
+
+
+
+    
     
 }
