@@ -12,7 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 57af69e654abdf04589f91d5bc6d7b20, type: 3}
   m_Name: Test_dialogues
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
-  _texte: textedansletexte
-  _texte02: dialogue 02
-  _speed: 0.1
+  _texte: Salut le morveu, qu'est ce que tu m'veux ?
+  _texte02: "Aujourd'hui est un jour sp\xE9cial, l'ami."
+  _texte03: "Bien s\xFBr que c'en est un, tu me prends pour un imb\xE9cile. J'ai
+    tout pr\xE9par\xE9 pour qu'il se passe dans les r\xE8gles du l'art. Tu dois absolument
+    \xEAtre l\xE0."
+  _texte04: "\xC9videment que je dois \xEAtre l\xE0, sinon cette journ\xE9e n'aurait
+    aucun sens."
+  _texte05: "Redescend sur terre l\u2019ami. Litt\xE9ralement. C'est ici que va se
+    passer la f\xEAte. Je t\u2019attendrais en bas."
+  _speed: 0.02
   _color: {r: 1, g: 1, b: 1, a: 0}

@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -15,7 +16,8 @@ public class Space_interactions : MonoBehaviour
 
     void Start()
     {
-        _pass_dialogue = InputSystem.actions.FindAction("Attack");
+        _pass_dialogue = InputSystem.actions.FindAction("Interact");
+        _pass_dialogue.Disable();
     }
 
     void OnTriggerEnter(Collider other)
@@ -35,16 +37,38 @@ public class Space_interactions : MonoBehaviour
 
     void Update()
     {
-        if (_pass_dialogue.WasPressedThisFrame() && _is_passing == true)
+        /*if (_pass_dialogue.WasPressedThisFrame() && _is_passing == true)
         {
             //DialogueManager.Instance.SkipDialogue(_data);
             //_is_passing = false;
         }
+        */
 
         if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 0)
         {
             DialogueManager.Instance.Dialogue_02(_data);
             _dialogue_index = 1;
+                       
+        }
+
+        if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 1)
+        {
+            DialogueManager.Instance.Dialogue_03(_data);
+            _dialogue_index = 2;
+            Debug.Log("dialogue_03");
+        }
+
+        if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 2)
+        {
+            DialogueManager.Instance.Dialogue_04(_data);
+            _dialogue_index = 3;
+            Debug.Log("dialogue_04");
+        }
+
+        if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 3)
+        {
+            DialogueManager.Instance.Dialogue_05(_data);
+            _dialogue_index = 4;
         }
 
     }   

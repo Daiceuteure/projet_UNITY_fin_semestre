@@ -27,7 +27,7 @@ public class DialogueManager : MonoBehaviour
             gameObject.SetActive(false);
         }
 
-        _pass_button = InputSystem.actions.FindAction("Attack");
+        _pass_button = InputSystem.actions.FindAction("Interact");
 
     }
 
@@ -41,6 +41,27 @@ public class DialogueManager : MonoBehaviour
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine02(_data));
+    }
+
+    public void Dialogue_03(DialogueData _data)
+    {
+        StopAllCoroutines();
+        _croissant_texte.text = "";
+        StartCoroutine(TypeLine03(_data));
+    }
+
+    public void Dialogue_04(DialogueData _data)
+    {
+        StopAllCoroutines();
+        _croissant_texte.text = "";
+        StartCoroutine(TypeLine04(_data));
+    }
+
+    public void Dialogue_05(DialogueData _data)
+    {
+        StopAllCoroutines();
+        _croissant_texte.text = "";
+        StartCoroutine(TypeLine05(_data));
     }
 
     public void SkipDialogue(DialogueData _data)
@@ -57,6 +78,7 @@ public class DialogueManager : MonoBehaviour
             _croissant_texte.text += c;
             yield return new WaitForSeconds(_data._speed);
         }
+        yield return new WaitForSeconds(1);
         _pass_button.Enable();
 
     }
@@ -69,8 +91,46 @@ public class DialogueManager : MonoBehaviour
             _croissant_texte.text += c;
             yield return new WaitForSeconds(_data._speed);
         }
-        _pass_button.Disable();
+        yield return new WaitForSeconds(1);
+        _pass_button.Enable();
     }
 
 
+    public IEnumerator TypeLine03(DialogueData _data)
+    {
+        _pass_button.Disable();
+        foreach (char c in _data._texte03.ToCharArray())
+        {
+            _croissant_texte.text += c;
+            yield return new WaitForSeconds(_data._speed);
+        }
+        yield return new WaitForEndOfFrame();
+
+        _pass_button.Enable();
+    }
+
+
+
+    public IEnumerator TypeLine04(DialogueData _data)
+    {
+        _pass_button.Disable();
+        foreach (char c in _data._texte04.ToCharArray())
+        {
+            _croissant_texte.text += c;
+            yield return new WaitForSeconds(_data._speed);
+        }
+        _pass_button.Enable();
+    }
+
+
+    public IEnumerator TypeLine05(DialogueData _data)
+    {
+        _pass_button.Disable();
+        foreach (char c in _data._texte05.ToCharArray())
+        {
+            _croissant_texte.text += c;
+            yield return new WaitForSeconds(_data._speed);
+        }
+        _pass_button.Enable();
+    }
 }
