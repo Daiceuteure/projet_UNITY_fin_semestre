@@ -22,7 +22,7 @@ public class Space_interactions : MonoBehaviour
 
     void Start()
     {
-        _pass_dialogue = InputSystem.actions.FindAction("Interact");
+        _pass_dialogue = InputSystem.actions.FindAction("Attack");
         _pass_dialogue.Disable();
 
         _cadre_cidi.SetActive(false);

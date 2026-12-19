@@ -13,7 +13,7 @@ public class Teleport_through_scenes : MonoBehaviour
 
         if (other.CompareTag("goto_eclipse_hub"))
         {
-            SceneManager.LoadScene("Assets/Scenes/Hub_scene.unity");
+            SceneManager.LoadScene("Assets/Scenes/Eclipse_scene.unity");
         }
     }
 		

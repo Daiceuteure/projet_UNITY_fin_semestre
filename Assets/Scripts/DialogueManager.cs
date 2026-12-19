@@ -27,7 +27,7 @@ public class DialogueManager : MonoBehaviour
             gameObject.SetActive(false);
         }
 
-        _pass_button = InputSystem.actions.FindAction("Interact");
+        _pass_button = InputSystem.actions.FindAction("Attack");
 
     }
 

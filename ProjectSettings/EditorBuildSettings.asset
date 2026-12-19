@@ -9,11 +9,14 @@ EditorBuildSettings:
     path: Assets/Scenes/Hub_scene.unity
     guid: 3eaa898467b794f46ab73ec92ea4e4d5
   - enabled: 1
+    path: Assets/Scenes/Cake_scene.unity
+    guid: e02bd1f559eb14e45aa280a4c27640ea
+  - enabled: 1
     path: Assets/Scenes/Space_scene.unity
     guid: 561bc6243de68dc41a7c46bb5cd9091a
   - enabled: 1
-    path: Assets/Scenes/Cake_scene.unity
-    guid: e02bd1f559eb14e45aa280a4c27640ea
+    path: Assets/Scenes/Eclipse_scene.unity
+    guid: b8ffd6ca0c313ee4686134e436d7baac
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
