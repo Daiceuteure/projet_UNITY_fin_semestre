@@ -15,16 +15,18 @@ public class CharacterMovement : MonoBehaviour
     [SerializeField] private float _sprintMult = 2f;
     [SerializeField] private float _jumpForce = 5f;
 
-    private Vector2 input = Vector2.zero;
+    private PlayerAnimationController _animations;
 
+    private Vector2 input = Vector2.zero;
+    private Vector2 inputValue;
     private Vector3 move = Vector3.zero;
 
-    void GetInput()
+    private Vector2 GetInput()
     {
         input = _moveAction.ReadValue<Vector2>();
         move = new Vector3(input.x, 0f, input.y);
         move = cam.transform.TransformDirection(move);
-
+        return input;
     }
 
     void Awake()
@@ -33,6 +35,7 @@ public class CharacterMovement : MonoBehaviour
         _moveAction = InputSystem.actions.FindAction("Move");
         _jumpAction = InputSystem.actions.FindAction("Jump");
         _sprintAction = InputSystem.actions.FindAction("Sprint");
+        _animations = GetComponent<PlayerAnimationController>();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -44,8 +47,8 @@ public class CharacterMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        GetInput();
-
+        inputValue = GetInput();
+        _animations.SetWalking(inputValue.sqrMagnitude > 0.01f);
         Vector3 velocity = move * _moveSpeed;
         if (_sprintAction.IsPressed())
         {
