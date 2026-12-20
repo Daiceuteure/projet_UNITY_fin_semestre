@@ -477,6 +477,34 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1197992122224348847, guid: cf6538b0c202df8419ab7d3507464257, type: 3}
   m_PrefabInstance: {fileID: 943436100}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1373194877 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2709527065669707763, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+  m_PrefabInstance: {fileID: 9195954140341531940}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &1373194880
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1373194877}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 1.1187513
+  m_Height: 3.5686536
+  m_Direction: 1
+  m_Center: {x: -0.044750452, y: 0.89996934, z: -0.014972687}
 --- !u!1 &1680705096
 GameObject:
   m_ObjectHideFlags: 0
@@ -590,6 +618,66 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &9195954140341531940
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2709527065669707763, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_Name
+      value: Euyene
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.49972853
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.869
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.3408386
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3373754871050992969, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2709527065669707763, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1373194880}
+  m_SourcePrefab: {fileID: 100100000, guid: 781c4de350b85ab40b7c1a5c20550f3b, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -598,3 +686,4 @@ SceneRoots:
   - {fileID: 1021775571}
   - {fileID: 1680705100}
   - {fileID: 943436100}
+  - {fileID: 9195954140341531940}
