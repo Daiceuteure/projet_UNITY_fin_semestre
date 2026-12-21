@@ -69,6 +69,11 @@ public class CharacterMovement : MonoBehaviour
         {
             _rb.AddForce(Vector3.up * _jumpForce, ForceMode.Impulse);
         }
+
+        if (_rb.position.y < -75f)
+        {
+            _rb.position = new Vector3(0f, 1.10f, -3f);
+        }
     }
 
     private bool IsGrounded()

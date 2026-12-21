@@ -23886,9 +23886,9 @@ MonoBehaviour:
   _minPitch: -70
   _maxPitch: 80
   _eyeHeight: 1
-  _pivotHeight: 1.5
-  _distance: 4
-  _shoulderOffset: 0.5
+  _pivotHeight: 0.5
+  _distance: 2.75
+  _shoulderOffset: 0.45
   _rotatePlayerInThirdPerson: 1
   _collisionLayers:
     serializedVersion: 2
@@ -236680,9 +236680,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 438965607}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -207}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 0, y: 234}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &590389620
@@ -393271,10 +393271,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 438965607}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -332.5, y: -117.5}
-  m_SizeDelta: {x: 318.5, y: 47.4}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: -332.5, y: 323.5}
+  m_SizeDelta: {x: 318.5, y: 47.399994}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &964000605
 MonoBehaviour:
@@ -700464,10 +700464,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 438965607}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -2, y: -248.7}
-  m_SizeDelta: {x: 746.7, y: 120.2}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: -2, y: 192.3}
+  m_SizeDelta: {x: 746.7, y: 120.20001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1719319047
 MonoBehaviour:
