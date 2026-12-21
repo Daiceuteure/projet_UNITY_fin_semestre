@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   _texte: On se connait pas vraiment mais dis moi, tu sais quel jour nous sommes
     aujourd'hui ?
-  _texte02: "Bah, c'est \xE9vident, c'est ton anniversaire."
+  _texte02: Bah, c'est evident, c'est ton anniversaire.
   _texte03: :D
   _texte04: None
   _texte05: None

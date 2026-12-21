@@ -31,39 +31,39 @@ public class DialogueManager : MonoBehaviour
 
     }
 
-    public void StartDialogue(DialogueData _data)
+    public void StartDialogue(DialogueData _data, Color _color)
     {
-        _croissant_texte.color = Color.red;
+        _croissant_texte.color = _color;
         StartCoroutine(TypeLine(_data));
     }
 
-    public void Dialogue_02(DialogueData _data)
+    public void Dialogue_02(DialogueData _data, Color _color)
     {
-        _croissant_texte.color = Color.blue;
+        _croissant_texte.color = _color;
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine02(_data));
     }
 
-    public void Dialogue_03(DialogueData _data)
+    public void Dialogue_03(DialogueData _data, Color _color)
     {
-        _croissant_texte.color = Color.red;
+        _croissant_texte.color = _color;
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine03(_data));
     }
 
-    public void Dialogue_04(DialogueData _data)
+    public void Dialogue_04(DialogueData _data, Color _color)
     {
-        _croissant_texte.color = Color.blue;
+        _croissant_texte.color = _color;
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine04(_data));
     }
 
-    public void Dialogue_05(DialogueData _data)
+    public void Dialogue_05(DialogueData _data, Color _color)
     {
-        _croissant_texte.color = Color.red;
+        _croissant_texte.color = _color;
         StopAllCoroutines();
         _croissant_texte.text = "";
         StartCoroutine(TypeLine05(_data));

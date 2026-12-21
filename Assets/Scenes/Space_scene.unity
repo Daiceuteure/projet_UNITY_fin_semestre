@@ -1566,6 +1566,7 @@ MonoBehaviour:
   _nom_cidi: {fileID: 718750123}
   _cadre_croissant: {fileID: 102687012}
   _nom_croissant: {fileID: 1783329778}
+  _dialogue_texte: {fileID: 1034429023}
 --- !u!1 &2065082619
 GameObject:
   m_ObjectHideFlags: 0

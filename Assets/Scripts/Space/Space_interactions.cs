@@ -1,3 +1,4 @@
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -13,6 +14,8 @@ public class Space_interactions : MonoBehaviour
     public GameObject _nom_cidi;
     public GameObject _cadre_croissant;
     public GameObject _nom_croissant;
+
+    public TextMeshProUGUI _dialogue_texte;
 
     //variables pour afficher ou non les textes
     private bool _was_triggered = false;
@@ -34,6 +37,7 @@ public class Space_interactions : MonoBehaviour
     void OnTriggerEnter(Collider other)
     {
         //croissant
+        _dialogue_texte.font = Resources.Load<TMP_FontAsset>("Fonts/SHPinscher-Regular SDF_unity");
         if (other.CompareTag("Player") && _was_triggered == false)
         {
             _nom_croissant.SetActive(true);
@@ -41,7 +45,7 @@ public class Space_interactions : MonoBehaviour
             Debug.Log("heeheehee haaa");
             if (DialogueManager.Instance)
             {
-                DialogueManager.Instance.StartDialogue(_data);
+                DialogueManager.Instance.StartDialogue(_data, Color.red);
             }
             _was_triggered = true;
             //_is_passing = true;
@@ -61,6 +65,7 @@ public class Space_interactions : MonoBehaviour
         if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 4)
         {
             //cidy
+            _dialogue_texte.font = Resources.Load<TMP_FontAsset>("Fonts/Windows Regular SDF");
             _nom_cidi.SetActive(false);
             _cadre_cidi.SetActive(false);
             _nom_croissant.SetActive(false);
@@ -74,11 +79,12 @@ public class Space_interactions : MonoBehaviour
         if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 3)
         {
             //croissant
+            _dialogue_texte.font = Resources.Load<TMP_FontAsset>("Fonts/SHPinscher-Regular SDF_unity");
             _nom_cidi.SetActive(false);
             _cadre_cidi.SetActive(false);
             _nom_croissant.SetActive(true);
             _cadre_croissant.SetActive(true);
-            DialogueManager.Instance.Dialogue_05(_data);
+            DialogueManager.Instance.Dialogue_05(_data, Color.red);
             _dialogue_index = 4;
 
         }
@@ -86,33 +92,36 @@ public class Space_interactions : MonoBehaviour
         if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 2)
         {
             //cidy
+            _dialogue_texte.font = Resources.Load<TMP_FontAsset>("Fonts/Windows Regular SDF");
             _nom_cidi.SetActive(true);
             _cadre_cidi.SetActive(true);
             _nom_croissant.SetActive(false);
             _cadre_croissant.SetActive(false);
-            DialogueManager.Instance.Dialogue_04(_data);
+            DialogueManager.Instance.Dialogue_04(_data, Color.blue);
             _dialogue_index = 3;
         }
 
         if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 1)
         {
             //croissant
+            _dialogue_texte.font = Resources.Load<TMP_FontAsset>("Fonts/SHPinscher-Regular SDF_unity");
             _nom_cidi.SetActive(false);
             _cadre_cidi.SetActive(false);
             _nom_croissant.SetActive(true);
             _cadre_croissant.SetActive(true);
-            DialogueManager.Instance.Dialogue_03(_data);
+            DialogueManager.Instance.Dialogue_03(_data, Color.red);
             _dialogue_index = 2;
         }
 
         if (_pass_dialogue.WasPressedThisFrame() && _is_passing == false && _dialogue_index == 0)
         {
             //cidy
+            _dialogue_texte.font = Resources.Load<TMP_FontAsset>("Fonts/Windows Regular SDF");
             _nom_cidi.SetActive(true);
             _cadre_cidi.SetActive(true);
             _nom_croissant.SetActive(false);
             _cadre_croissant.SetActive(false);
-            DialogueManager.Instance.Dialogue_02(_data);
+            DialogueManager.Instance.Dialogue_02(_data, Color.blue);
             _dialogue_index = 1;
 
         }

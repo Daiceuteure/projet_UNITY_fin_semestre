@@ -36,6 +36,7 @@ public class Eclipse_interactions : MonoBehaviour
     void OnTriggerEnter(Collider other)
     {
         //croissant
+        _dialogue_texte.font = Resources.Load<TMP_FontAsset>("Fonts/SHPinscher-Regular SDF_unity");
         _bulle_croissant.SetActive(true);
         _nom_croissant.SetActive(true);
         if (other.CompareTag("Player") && _was_triggered == false)
@@ -43,7 +44,7 @@ public class Eclipse_interactions : MonoBehaviour
             Debug.Log("heeheehee haaa");
             if (DialogueManager.Instance)
             {
-                DialogueManager.Instance.StartDialogue(_data);
+                DialogueManager.Instance.StartDialogue(_data, Color.red);
             }
             _was_triggered = true;
             //_is_passing = true;
