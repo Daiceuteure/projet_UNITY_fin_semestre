@@ -1,3 +1,4 @@
+using UnityEditor.Animations;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,6 +7,8 @@ public class CharacterMovement : MonoBehaviour
 
     [SerializeField] private Camera cam;
     private Rigidbody _rb;
+
+    
 
     private InputAction _moveAction;
     private InputAction _jumpAction;
@@ -53,6 +56,11 @@ public class CharacterMovement : MonoBehaviour
         if (_sprintAction.IsPressed())
         {
             velocity *= _sprintMult;
+            _animations.SetRunning(true);
+        }
+        if (_sprintAction.WasReleasedThisFrame())
+        {
+            _animations.SetRunning(false);
         }
         velocity.y = _rb.linearVelocity.y;
         _rb.linearVelocity = velocity;

@@ -9,4 +9,9 @@ public class PlayerAnimationController : MonoBehaviour
     {
         _animator.SetBool("isWalking", isWalking);
     }
+
+    public void SetRunning(bool isRunning)
+    {
+        _animator.SetBool("isRunning", isRunning);
+    }
 }

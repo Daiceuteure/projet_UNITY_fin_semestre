@@ -45,7 +45,7 @@ public class MouseLookCamera : MonoBehaviour
         if (_player != null) yaw = _player.eulerAngles.y;
         LockCursor(true); // on bloque le curseur au centre de l'écran pour pas qu'il sorte
 
-        _mode = ViewMode.FirstPerson;
+        _mode = ViewMode.ThirdPerson;
     }
 
     // LateUpdate s'execute après l'Update (là où le joueur bouge dans votre autre script)

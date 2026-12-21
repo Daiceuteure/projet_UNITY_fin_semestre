@@ -23,7 +23,6 @@ public class Eclipse_interactions : MonoBehaviour
 
     //variables pour afficher ou non les textes
     private bool _was_triggered = false;
-    private int _dialogue_index = 0;
 
 
     void Start()
