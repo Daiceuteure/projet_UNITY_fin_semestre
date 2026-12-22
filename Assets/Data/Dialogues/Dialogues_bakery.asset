@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57af69e654abdf04589f91d5bc6d7b20, type: 3}
+  m_Name: Dialogues_bakery
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  _texte: "Bonjour Cidy ! Est-ce-que tu vas bien? Tu n'es pas cense etre la cela
+    dit, j'aimerai que tu sois tout aussi surpris que les invites de cette fete.
+    Je suis actuellement en train de preparer un d\xE9licieux gateau."
+  _texte02: (Au chocolat ! C'est mon gout prefere) Je n'y manquerai pas, aujourd'hui
+    est un jour tres special apres tout.
+  _texte03: 'Tout a fait, c''est pour ca que je te donne le privilege d''actualiser
+    la page pour passer a la suite, si tu vois ce que je veux dire. '
+  _texte04: None
+  _texte05: None
+  _speed: 0.02
+  _color: {r: 1, g: 1, b: 1, a: 0}
