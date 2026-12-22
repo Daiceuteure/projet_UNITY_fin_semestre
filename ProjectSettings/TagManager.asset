@@ -7,6 +7,7 @@ TagManager:
   - Space
   - Croissant_space
   - goto_eclipse_hub
+  - goto_bakery
   layers:
   - Default
   - TransparentFX

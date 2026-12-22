@@ -82336,9 +82336,10 @@ GameObject:
   - component: {fileID: 204966312}
   - component: {fileID: 204966311}
   - component: {fileID: 204966310}
+  - component: {fileID: 204966314}
   m_Layer: 0
   m_Name: Sphere
-  m_TagString: Untagged
+  m_TagString: goto_bakery
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -82436,6 +82437,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &204966314
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 204966309}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.7, y: 0.7, z: 0.7}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!4 &205022451 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2437044695333054208, guid: 58dfacc337a06d242ab7f3d9cfad14a7, type: 3}

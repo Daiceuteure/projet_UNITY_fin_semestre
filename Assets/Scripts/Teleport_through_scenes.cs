@@ -15,6 +15,11 @@ public class Teleport_through_scenes : MonoBehaviour
         {
             SceneManager.LoadScene("Assets/Scenes/Eclipse_scene.unity");
         }
+
+		if (other.CompareTag("goto_bakery"))
+		{
+			SceneManager.LoadScene("Assets/Scenes/Cake_scene.unity");
+		}
     }
 		
   

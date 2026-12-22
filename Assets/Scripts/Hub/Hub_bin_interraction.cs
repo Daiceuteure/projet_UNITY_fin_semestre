@@ -27,11 +27,6 @@ public class Hub_bin_interraction : MonoBehaviour
     private int _dialogue_index = 0;
     private bool _was_triggered = false;
 
-    public static TMP_FontAsset ToTMP(FontAsset source)
-    {
-        Font font = source.sourceFontFile;
-        return TMP_FontAsset.CreateFontAsset(font);
-    }
 
     void Start()
     {
@@ -54,7 +49,6 @@ public class Hub_bin_interraction : MonoBehaviour
             _dialogue_texte.font = Resources.Load<TMP_FontAsset>("Fonts/Windows Regular SDF");
             _nom_cidi.SetActive(true);
             _bulle_cidi.SetActive(true);
-            Debug.Log("heeheehee haaa");
             if (DialogueManager.Instance)
             {
                 DialogueManager.Instance.StartDialogue(_data, Color.blue);
